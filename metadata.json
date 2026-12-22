@@ -1,0 +1,6 @@
+{
+  "name": "Mini Chat",
+  "description": "Interactive Flutter Mini Chat preview with offline English-to-Telugu translation, dark theme, and downloadable Dart source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
