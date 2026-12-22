@@ -1,3 +1,18 @@
-Mini Chat is a simple single-screen Flutter messaging app with offline English-to-Telugu translation and dark theme support.
-Run `flutter pub get` in the project directory to install dependencies.
-Run `flutter run -d chrome` to launch the application in Google Chrome.
+
+Mini Chat – Flutter Application
+
+Developed by: Akshay Kumar Boda
+Roll Number: 23E41A66F9
+Department: Artificial Intelligence and Machine Learning (AIML)
+
+A simple Flutter chat application featuring chat bubbles, English-to-Telugu translation, message sending, input validation, and automatic scrolling.
+
+Installation
+
+Run "flutter pub get" to install the project dependencies.
+
+Run Application
+
+Run "flutter run -d chrome" to launch the application in Google Chrome
+
+
